@@ -1,0 +1,35 @@
+[
+    {
+        "id": "featured-project-pihms",
+        "title": "PI-HMS",
+        "year": "2019",
+        "location": "Bangalore, India",
+        "demo": "http://pihms.co.in/",
+        "tags": ["C#", "ASP.NET MVC", "SQL", "AngularJS", "HTML&CSS"],
+        "description": "A hospital’s day is a relay race between departments. PI-HMS brings outpatient, inpatient, diagnostics, accounts, and analytics workflows into one role-based system—helping teams keep the work moving.",
+        "image": "/assets/featured-projects/demo_pihms.webp",
+        "jpg": "/assets/featured-projects/demo_pihms.jpeg"
+    },
+    {
+        "id": "featured-project-honore",
+        "title": "Honore",
+        "year": "2020",
+        "location": "Bangalore, India",
+        "demo": "https://honore.in/",
+        "tags": ["C#", "ASP.NET MVC", "SQL", "JavaScript", "HTML&CSS"],
+        "description": "A storefront for Honore Bakers that connects product management, ordering, and online payments for both business and individual customers, with the back-office tools to keep orders on track.",
+        "image": "/assets/featured-projects/demo_honore.webp",
+        "jpg": "/assets/featured-projects/demo_honore.jpeg"
+    },
+    {
+        "id": "featured-project-kier",
+        "title": "Healthcare systems in the field",
+        "year": "2019",
+        "location": "Bangalore, India",
+        "demo": "http://pihms.co.in/",
+        "tags": ["KIER", "Yogananda", "BBMP", "ASILO", "& more"],
+        "description": "Healthcare software has to work beyond the demo. Hospital and laboratory systems I contributed to have been deployed across 10+ sites in Karnataka and Goa, supporting real operational workflows from patient care to lab reporting.",
+        "image": "/assets/featured-projects/demo_kier.webp",
+        "jpg": "/assets/featured-projects/demo_kier.jpeg"
+    }
+]

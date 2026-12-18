@@ -1,0 +1,66 @@
+{
+    "educations": [
+        {
+            "id": "edu-1",
+            "school": "University BDT College of Engineering",
+            "degree": "M.Tech in Computer Science",
+            "duration": "2017 – 2019",
+            "content": [
+                "CGPA: 8.22/10.00",
+                "Courses: Machine Learning, Big Data, Computer Networks, Artificial Intelligence"
+            ]
+        }
+    ],
+    "experiences": [
+        {
+            "id": "exp-1",
+            "company": "Cognizant",
+            "position": "Product Specialist · Technical",
+            "duration": "Oct 2022 – Present",
+            "description": [
+                "Build reusable C#/.NET components and enterprise application features, with an eye toward maintainability and dependable integrations.",
+                "Contributed to enterprise application enhancements and custom integrations that improved operational efficiency and supported better user experiences.",
+                "Contributed to legacy modernization and web-based workflows that helped secure a client project conversion worth approximately $1.2M.",
+                "Used LLMs and GitHub Copilot to support code generation, debugging, refactoring, unit testing, and technical documentation."
+            ]
+        },
+        {
+            "id": "exp-2",
+            "company": "Pragathi InfoTech",
+            "position": "Software Engineer",
+            "duration": "Jan 2019 – Oct 2022",
+            "description": [
+                "Helped build PI-HMS, a role-based hospital platform spanning outpatient, inpatient, diagnostics, accounts, and analytics workflows.",
+                "Developed and supported hospital and laboratory systems used across 10+ sites in Karnataka and Goa.",
+                "Worked across a platform journey from desktop software to web applications, alongside LIMS, data exchange, and e-commerce projects.",
+                "Partnered with subject-matter experts to turn day-to-day operational needs into practical software."
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "title": "Backend & APIs",
+            "tools": [
+                "C#",
+                ".NET",
+                ".NET Core",
+                "ASP.NET MVC",
+                "Web API",
+                "OOP"
+            ]
+        },
+        {
+            "title": "Frontend",
+            "tools": ["JavaScript", "Angular", "React", "Vue", "AngularJS", "jQuery"]
+        },
+        {
+            "title": "Data & quality",
+            "tools": ["SQL Server", "MySQL", "Unit Testing", "Integration Testing", "Query Optimization"]
+        },
+        {
+            "title": "AI & workflow",
+            "tools": ["Generative AI", "LLMs", "GitHub Copilot", "Prompt Engineering", "Machine Learning", "Reinforcement Learning"]
+        }
+    ],
+    "blog": []
+}

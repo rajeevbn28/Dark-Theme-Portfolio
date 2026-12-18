@@ -1,0 +1,30 @@
+{
+    "name": "Rajeev B N",
+    "logoType": {
+        "mobile": "RJ",
+        "desktop": "Rajeev B N"
+    },
+    "mainPicture": "/assets/RJ.webp",
+    "mainPictureJPG": "/assets/RJ.jpeg",
+    "pronunciation": "/rah- jeev/",
+    "audioFile": "/assets/name-pro.mp3",
+    "cssVarPrefix": "rj",
+    "email": "rajeevbn28@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rajeev-b-n-81098056/",
+    "github": "https://github.com/rajeevbn28",
+    "resume": "https://drive.google.com/file/d/1y2JGtPToKfP8m8_C2IY3nR2VZsURKr6E/view?usp=sharing",
+    "socials": [
+        {
+            "type": "linkedin",
+            "link": "https://www.linkedin.com/in/rajeev-b-n-81098056/"
+        },
+        {
+            "type": "github",
+            "link": "https://github.com/rajeevbn28"
+        },
+        {
+            "type": "mail",
+            "link": "mailto:rajeevbn28@gmail.com"
+        }
+    ]
+}

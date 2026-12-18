@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <!-- Primary Meta Tags -->
+        <title>Portfolio • Rajeev B N</title>
+        <meta name="title" content="Portfolio • Rajeev B N" />
+        <meta
+            name="description"
+            content="Rajeev B N is a full-stack software engineer building enterprise, healthcare, and web applications with C# and .NET."
+        />
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://rjbn.netlify.app/" />
+        <meta property="og:title" content="Portfolio • Rajeev B N" />
+        <meta
+            property="og:description"
+            content="Rajeev B N is a full-stack software engineer building enterprise, healthcare, and web applications with C# and .NET."
+        />
+        <meta property="og:image" content="/logo.png" />
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image" />
+        <meta property="twitter:url" content="https://rjbn.netlify.app/" />
+        <meta property="twitter:title" content="Portfolio • Rajeev B N" />
+        <meta
+            property="twitter:description"
+            content="Rajeev B N is a full-stack software engineer building enterprise, healthcare, and web applications with C# and .NET."
+        />
+        <meta property="twitter:image" content="/logo.png" />
+
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <link rel="icon" href="%PUBLIC_URL%/logo.png" />
+
+        <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+        <meta name="theme-color" content="#1A202C" />
+        <script>
+            try {
+                const modeKey = "chakra-ui-color-mode";
+                const migrationKey = "rjbn-dark-mode-migration";
+
+                if (!localStorage.getItem(migrationKey)) {
+                    localStorage.setItem(modeKey, "dark");
+                    localStorage.setItem(migrationKey, "1");
+                } else if (!localStorage.getItem(modeKey)) {
+                    localStorage.setItem(modeKey, "dark");
+                }
+
+                const mode = localStorage.getItem(modeKey) || "dark";
+                document.documentElement.classList.remove("light", "dark");
+                document.documentElement.classList.add(mode);
+            } catch (error) {
+                document.documentElement.classList.remove("light");
+                document.documentElement.classList.add("dark");
+            }
+        </script>
+    </head>
+    <body>
+        <noscript>You need to enable JavaScript to run this app.</noscript>
+        <div id="root"></div>
+    </body>
+</html>
